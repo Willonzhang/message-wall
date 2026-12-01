@@ -1,0 +1,16 @@
+#依赖包：体积巨大能用npm install 重建，永远不进库
+node_modules/
+#构建产物：能用npm run build 重新生成，部署时单独传服务器
+dist/
+# 运行日志
+*.log
+#VScode会话文件
+.vscode/
+#个人文件与个人收款码：本地保留，永不入库
+/心得.txt
+front/client/src/assets/images/alipay.jpg
+front/client/src/assets/images/wechat.png
+admin/client/src/assets/images/alipay.jpg
+admin/client/src/assets/images/wechat.png
+#用户上传的运行时数据（照片等），属于用户隐私，永不入库；目录由服务启动时自动创建
+front/serve/data/

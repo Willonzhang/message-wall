@@ -1,0 +1,11 @@
+{
+  "name": "message-wall",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node start.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}

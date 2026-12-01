@@ -1,0 +1,88 @@
+//--------color---------
+@primary-color: #3B73F0;//全局主色
+@link-color: #1890ff;//全局链接色
+@cuccess-color: #22BF87;//全局成功色
+@warning-color: #F67770;//全局警告色
+@error-color: #F35248;//全局错误色
+@like: #F67770;//全局点赞色
+//-------- 主题变量：浅色（默认） ---------
+:root {
+  --bg-color: #fff;
+  --card-bg: rgba(255, 255, 255, 0.80);
+  --text-color: #202020;
+  --text-second: #5B5B5B;
+  --text-gray: #949494;
+  --hover-bg: #F6F6F8;
+  --border-color: #EBEBEB;
+}
+//-------- 主题变量：深色 ---------
+html[data-theme="dark"] {
+  --bg-color: #1A1A1E;
+  --card-bg: rgba(30, 30, 34, 0.80);
+  --text-color: #E8E8E8;
+  --text-second: #ABABAB;
+  --text-gray: #7A7A7A;
+  --hover-bg: #2A2A2E;
+  --border-color: #333338;
+}
+//-------- 中性色：值指向CSS变量，全局自动换肤 ---------
+@gray-0: var(--text-color);
+@gray-1: var(--text-second);
+@gray-2: var(--text-gray);
+@gray-9: var(--hover-bg);
+@gray-10: var(--bg-color);
+//-------- font ---------
+@size-12: 12px;
+@size-14: 14px;
+@size-16: 16px;
+//-------- 间距 ---------
+@padding-4: 4px;
+@padding-8: 8px;
+@padding-12: 12px;
+@padding-20: 20px;
+//-------- 动画 ---------
+@tr: all 0.3s; 
+//全局控制
+body {
+  padding: 0;
+  margin: 0;
+  line-height: 1.5;
+  color: @gray-0;
+  font-size: @size-14;
+  background-color: @gray-10;
+  transition: all 0.3s;
+  font-family: Avenir, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+p {
+  padding: 0;
+  margin: 0;
+}
+li {
+  list-style: none;
+}
+img {
+  padding: 0;
+  margin: 0;
+  display: block;
+}
+a {
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+input,textarea {
+  outline: none;
+}
+//-------- 手机端兜底：禁止横向滚动条 ---------
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+@font-face {
+  font-family: fa;
+  src: url('@/assets/fonts/zysxt.ttf');
+}
